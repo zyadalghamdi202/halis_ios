@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "431136128763",
+    "firebase_url": "https://halis-5283d-default-rtdb.firebaseio.com",
+    "project_id": "halis-5283d",
+    "storage_bucket": "halis-5283d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431136128763:android:c0a7770ef0190ff0c0ba5e",
+        "android_client_info": {
+          "package_name": "com.example.halis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwrlosGaj18S9zPvKUTziolMKJCS5mA4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
